@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#141826"/>
+  <!-- blocky blaster -->
+  <path d="M72 184H344V264H248V296H216V392H128V264H72Z" fill="#3ddc97"/>
+  <path d="M96 160H136V184H96ZM296 168H328V184H296Z" fill="#3ddc97"/>
+  <rect x="152" y="208" width="152" height="24" fill="#7c6cf2"/>
+  <!-- shot: linked nodes -->
+  <path d="M376 224H448" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#fff"><circle cx="376" cy="224" r="28"/><circle cx="448" cy="224" r="18"/></g>
+</svg>
